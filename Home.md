@@ -1,1 +1,1 @@
-**coming soon**
+You can find information about permissions [here](https://github.com/michael1011/BackPacks/wiki/Permissions) and about commands [here](https://github.com/michael1011/BackPacks/wiki/Commands).
