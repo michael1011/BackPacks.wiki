@@ -1,1 +1,1 @@
-Read about the permissions and commands [here](https://github.com/michael1011/BackPacks/wiki/Permissions-and-commands). On this page you will learn how to configure the plugin and create your own backpacks.
+Read about the permissions and commands [here](https://github.com/michael1011/BackPacks/wiki/Permissions-and-commands). On this page you will learn how to configure the plugin and how to create your own backpacks.
