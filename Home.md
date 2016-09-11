@@ -33,7 +33,7 @@ Now we define what the backpack *test* should be:
     # and must be divisible by 9 
     slots: 9
 
-    # get a list of all materials: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+    # get a list of all materials: http://bit.ly/21vbetj
     # the material of the backpack
     material: "COMPASS"
 
