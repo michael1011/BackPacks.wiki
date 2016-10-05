@@ -17,6 +17,6 @@ All commands are explained ingame and have tab completion.
 |Command|Alias|Description|
 |---|---|---|
 |bpgive|bpg|give a backpack to a player|
-|bpopen|bpo|see the backpacks of all players|
+|bpopen|bpo|see the backpack of a player|
 |bpcreate|bpc|create new backpacks easily|
 |bpreload|bpr|reload the configuration files|
