@@ -4,7 +4,7 @@ You can find the sample configuration [here](https://github.com/michael1011/Back
 
 ### normal
 
-The normal type is like a chest. You can store your items in it. This backpack requires the option `slots`. This value must be a int and divisible by 9. The `littleBackPack` and the `normalBackPack` in the sample configuration have the type normal.
+The normal type is like a chest. You can store your items in it. This backpack requires the option `slots`. This value must be a number and divisible by 9. The `littleBackPack` and the `normalBackPack` in the sample configuration have the type normal.
 
 ![sample picture](https://picload.org/image/rdgdcpio/2016-09-11_14.53.30.png)
 
