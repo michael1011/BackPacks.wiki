@@ -1,6 +1,6 @@
 Read about the permissions and commands [here](https://github.com/michael1011/BackPacks/wiki/Permissions-and-commands) and about the types [here](https://github.com/michael1011/BackPacks/wiki/Types). On this page you will learn how to create your own backpacks.
 
-I recommend that you use the `bpcreate` command to create new backpacks. It's much easier because every step is explained ingame. Start creating a backpack with `/bpcreate`.
+**I recommend that you use the `bpcreate` command to create new backpacks. It's much easier because every step is explained ingame. Start creating a backpack with `/bpcreate`.**
 
 There are comments in the config but I want to explain it a bit more. You can find a sample configuration [here](https://github.com/michael1011/BackPacks/blob/master/src/main/resources/config.yml). Lines that start with *#* are my explanation. Make sure you make as many spaces as I. This is important for .yml files.
 
