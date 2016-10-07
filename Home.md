@@ -41,6 +41,9 @@ Now we define what the backpack *test* should be:
     # how to craft it
     # must be unique 
     crafting:
+      # if you want to disable the crafting you have to set only this value
+      disabled: true
+
       1: "I+L+I"
       2: "L+C+L"
       3: "I+L+I"
