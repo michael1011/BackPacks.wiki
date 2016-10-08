@@ -41,10 +41,6 @@ Now we define what the backpack *test* should be:
     # how to craft it
     # must be unique 
     crafting:
-      # if you want to disable the crafting you have to set only this value
-      disabled: true
-
-      # if you want to craft the backpack ignore the line above
       1: "I+L+I"
       2: "L+C+L"
       3: "I+L+I"
@@ -56,4 +52,34 @@ Now we define what the backpack *test* should be:
         C: "COMPASS"
 ```
 
-Save the config and reload the server or use */bpreload*. Your new backpack should work! :)
+Save the config and reload the server or use */bpreload*. Your new backpack should work!
+
+## Additional options
+There are some additional options you can set but these are optional:
+*  You can disable the crafting of a backpack:
+```
+    crafting:
+
+      # if you want to disable the crafting you have to set only this value
+      disabled: true
+```
+
+* Set the title of the inventory the backpack *(only normal and furnace backpacks)* opens:
+```
+    type: "normal"
+
+    inventoryTitle: "&8Custom inventory title"
+
+    description:
+```
+
+* The plugin can play a sound when a backpack opens and closes (find all available sounds [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)):
+```
+    type: "normal"
+  
+    sounds:
+      open: "ENTITY_ENDERMEN_TELEPORT"
+      close: "ITEM_BOTTLE_FILL"
+
+    description:
+```
